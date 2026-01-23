@@ -5,7 +5,7 @@
 <tr>
 <td width="230" align="center" valign="middle">
 <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/9a/6f/42/9a6f4284-9490-1f0c-8fba-5f48d2f75cdf/AppIcon-85-220-4-2x.png/1200x630bb.png" width="200"><br>
-<a href="https://mac-share-apps.github.io/.github/flyingbee-pdf-to-excel">
+<a href="https://ysids-apps-hub.github.io/.github/flyingbee-pdf-to-excel">
 <img src="https://i.postimg.cc/7LTTZgxF/macos-badge-noborder.png" width="180">
 </a><br><br>
 <div align="center">
